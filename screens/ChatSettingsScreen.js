@@ -4,7 +4,7 @@ import { StyleSheet, View, Text } from "react-native";
 const ChatSettingsScreen = (props) => {
   return (
     <View style={styles.container}>
-      <Text>Chat list screen</Text>
+      <Text>Chat Settings screen</Text>
     </View>
   );
 };
